@@ -20,8 +20,8 @@ Lernprojekte kennzeichne ich ausdrücklich. Bei Gruppenarbeiten beschreibe ich m
 
 | Projekt | Worum es geht | Technik | Status |
 |---|---|---|---|
+| [Global Superstore](https://github.com/mwabner/global-superstore-power-bi) | Power-BI-Teamprojekt: Umsatz und Profitabilität von 51.290 Bestellpositionen – Rabatte über 30 % bündeln 88 % der Verluste | Power BI, Power Query, DAX | fertig |
 | Bank-Marketing-Analyse | IHK-Praxisprojekt: Analyse einer Bank-Marketing-Kampagne | KNIME, Power BI | in Vorbereitung |
-| Global Superstore | Power-BI-Abschlussprojekt: Geschäftsdaten entscheidungsorientiert für eine Geschäftsleitung aufbereiten | Power BI, Power Query, DAX | in Bearbeitung |
 | [vault-sync](https://github.com/mwabner/vault-sync) | Obsidian-Notizen selbst gehostet synchronisieren, ohne iCloud – im täglichen Einsatz | WebDAV, Git, Python, Docker | fertig |
 | [docker-audit](https://github.com/mwabner/docker-audit) | Findet Rechteprobleme auf Docker-Servern, bevor ein Dienst ausfällt; Inventar mit Verlauf | Python, SQLite, Docker | fertig |
 
