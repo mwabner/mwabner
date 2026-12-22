@@ -1,35 +1,42 @@
 # Michael Wabner
-**Data Analytics & Business Intelligence · IT-Erfahrung · Verständliche Entscheidungsgrundlagen**
+**Data Analytics & Business Intelligence · KI-gestützte Automatisierung · über 25 Jahre IT-Praxis**
+
+Microsoft Certified: Power BI Data Analyst Associate (PL-300) · Data Analyst (IHK)
 
 Ich bereite Daten so auf, dass Zusammenhänge sichtbar werden und Menschen fundierte Entscheidungen treffen können.
 
-Mein beruflicher Hintergrund umfasst IT-Administration, Webentwicklung, Online-Marketing und Selbstständigkeit. Aktuell richte ich meinen Schwerpunkt mit einer laufenden Fortbildung auf Datenanalyse und Business Intelligence aus.
+Mein Hintergrund: IT-Administration, Webentwicklung, Online-Marketing und Selbstständigkeit – zuletzt mit dem Schwerpunkt, Buchhaltungs- und Geschäftsdaten aus fremden Systemen zu beschaffen und für die Weiterverarbeitung aufzubereiten. Mit meiner laufenden Weiterbildung „Power BI & KI-Integrationsmanagement (IHK)“ richte ich mich auf Datenanalyse, Business Intelligence und den verantwortungsvollen Einsatz von KI aus.
 
-## Aktueller fachlicher Schwerpunkt
+## Fachlicher Schwerpunkt
 - **Power BI:** interaktive Berichte und verständliche Datenvisualisierung
-- **Power Query:** Datenaufbereitung und Datenqualität
+- **Power Query und SQL:** Datenaufbereitung und Datenqualität
 - **DAX:** Kennzahlen und Berechnungen
+- **Datenintegration:** Daten aus Altsystemen, Warenwirtschaft und DATEV zusammenführen
+- **KI im Arbeitsalltag:** KI-gestützte Entwicklung mit Claude Code, Model Context Protocol (MCP), selbst gehostete KI-Dienste
 - **Data Storytelling:** Geschäftsfragen, Erkenntnisse und Handlungsempfehlungen
 
-Diese Themen dokumentiere ich anhand meiner Lern- und Projektarbeit. Die jeweiligen Projektbeschreibungen zeigen den Stand und meinen eigenen Beitrag.
-
 ## Portfolio im Aufbau
-### Global Superstore – Power-BI-Abschlussprojekt
-**Status: in Bearbeitung**
+Lernprojekte kennzeichne ich ausdrücklich. Bei Gruppenarbeiten beschreibe ich meinen eigenen Anteil.
 
-Ziel ist ein Bericht, der Geschäftsdaten für eine Geschäftsleitung verständlich und entscheidungsorientiert aufbereitet. Der Projektumfang umfasst Datenbereinigung, Kennzahlen, Visualisierung und Data Storytelling.
+| Projekt | Worum es geht | Technik | Status |
+|---|---|---|---|
+| Bank-Marketing-Analyse | IHK-Praxisprojekt: Analyse einer Bank-Marketing-Kampagne | KNIME, Power BI | in Vorbereitung |
+| Global Superstore | Power-BI-Abschlussprojekt: Geschäftsdaten entscheidungsorientiert für eine Geschäftsleitung aufbereiten | Power BI, Power Query, DAX | in Bearbeitung |
+| [vault-sync](https://github.com/mwabner/vault-sync) | Obsidian-Notizen selbst gehostet synchronisieren, ohne iCloud – im täglichen Einsatz | WebDAV, Git, Python, Docker | fertig |
+| [docker-audit](https://github.com/mwabner/docker-audit) | Findet Rechteprobleme auf Docker-Servern, bevor ein Dienst ausfällt; Inventar mit Verlauf | Python, SQLite, Docker | fertig |
 
-Die Arbeitsprobe wird um Berichtsansichten, nachvollziehbare Ergebnisse, Analysegrenzen und meinen persönlichen Projektbeitrag ergänzt, sobald diese vorliegen.
-
-## Berufliche Perspektive
-Ich suche eine Einstiegsposition in **Data Analytics, Business Intelligence oder Reporting**, in der ich meinen technischen und geschäftlichen Hintergrund einbringen kann.
-
-**Region:** Nürnberg, Regensburg und Umgebung · **Arbeitsmodell:** hybrid oder remote
+## Zertifikate
+Microsoft PL-300 (2026) · Data Analyst (IHK) (2026) · KI-Manager (IHK, in Vorbereitung) · Anthropic Claude Academy (11 Kurse) · Kaggle Intro to SQL · Google Introduction to Generative AI · IBM AI Literacy · KI-Campus: Prompt Engineering, KI und Diversität
 
 ## Wie ich Projekte dokumentiere
 Geschäftsfrage → Datenqualität → Analyse → verständliche Ergebnisse → begründete Empfehlungen
 
-Lernprojekte kennzeichne ich ausdrücklich. Bei Gruppenarbeiten beschreibe ich meinen eigenen Anteil. Verwendete Datenquellen und Grenzen der Analyse mache ich nachvollziehbar.
+Verwendete Datenquellen und Grenzen der Analyse mache ich nachvollziehbar. Viele meiner Werkzeuge entstehen KI-gestützt mit Claude Code – Planung, Prüfung und Verantwortung liegen bei mir.
+
+## Berufliche Perspektive
+Ich suche eine Position in **Data Analytics, Business Intelligence, Reporting oder KI-gestützter Prozessautomatisierung**, in der ich meinen technischen und geschäftlichen Hintergrund einbringen kann.
+
+**Region:** Nürnberg, Regensburg und Umgebung · **Arbeitsmodell:** hybrid oder remote
 
 ## Kontakt
-[Mein LinkedIn-Profil](https://www.linkedin.com/in/mwabner/)
+[LinkedIn](https://www.linkedin.com/in/mwabner/) · [mwabner.de](https://mwabner.de)
